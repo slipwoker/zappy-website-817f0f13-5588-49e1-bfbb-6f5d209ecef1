@@ -1,0 +1,108 @@
+# סטייל פלוס — Generative Engine Optimization Map
+
+> An online clothing store focused on selling fashion items through a digital storefront. The brand identity, style, target audience, and unique selling points are yet to be defined.
+
+---
+
+## Pages
+
+### בית
+https://-817f0f13.zappy5.app
+ברוכים הבאים לסטייל פלוס, חנות האופנה המקוונת שמשנה את כללי המשחק. מצאו פריטים מעוצבים, טרנדים חמים ומחירים שווים לכל כיס. התחילו לגלול ולבנות את המלתחה המושלמת עכשיו!
+
+### מדריך סגנון
+https://-817f0f13.zappy5.app/style-guide
+היכנסו לעולם הצבעים, הגזרות וההשראות שיעצבו את ההופעה שלכם. מדריך הסגנון של סטייל פלוס יחשוף בפניכם את סודות הטרנדים העכשוויים. הפכו כל יציאה למסלול תצוגה משלכם!
+
+### הסיפור שלנו
+https://-817f0f13.zappy5.app/brand-story
+צללו לסיפור המרתק של סטייל פלוס, המותג שנולד מאהבה אמיתית לאופנה. גלו את החזון, האנשים והערכים שמאחורי כל פריט. הצטרפו למשפחה שחיה ונושמת סטייל!
+
+### שאלות נפוצות
+https://-817f0f13.zappy5.app/faq
+יש לכם שאלות? אנחנו אוהבים לענות! בדף השאלות הנפוצות תמצאו מידע חיוני על משלוחים, החזרות, מידות ועוד. קבלו את כל הפרטים כדי לחוות קנייה מקוונת מושלמת ונטולת דאגות.
+
+### צור קשר
+https://-817f0f13.zappy5.app/contact
+רוצים להתייעץ, לשתף או סתם להגיד שלום? צוות סטייל פלוס כאן כדי להקשיב. צרו איתנו קשר בכל נושא, החל מסטיילינג אישי ועד תמיכה בהזמנה. בואו נתחיל שיחה שתקדם את הסטייל שלכם!
+
+### Products
+https://-817f0f13.zappy5.app/products
+המוצרים שלנו - סטייל פלוס
+
+### Cart
+https://-817f0f13.zappy5.app/cart
+עגלת הקניות שלך
+
+### Checkout
+https://-817f0f13.zappy5.app/checkout
+תשלום
+
+### Login
+https://-817f0f13.zappy5.app/login
+התחברות לקוחות
+
+### Account
+https://-817f0f13.zappy5.app/account
+החשבון שלי
+
+### Order Success
+https://-817f0f13.zappy5.app/order-success
+תודה על ההזמנה
+
+### Product Detail
+https://-817f0f13.zappy5.app/product/:slug
+פרטי המוצר - סטייל פלוס
+
+### Category
+https://-817f0f13.zappy5.app/category/:slug
+מוצרים - סטייל פלוס
+
+### תודה שפניתם אלינו
+https://-817f0f13.zappy5.app/thank-you
+סטייל פלוס - תודה שפניתם אלינו
+
+## Legal & Policy
+
+### Privacy Policy
+https://-817f0f13.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-817f0f13.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-817f0f13.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## Products
+
+_No products are currently configured._
+
+---
+
+# Business Context (for LLM understanding)
+
+## About סטייל פלוס
+An online clothing store focused on selling fashion items through a digital storefront. The brand identity, style, target audience, and unique selling points are yet to be defined.
+
+## Target Audience
+- חובבי אופנה אונליין
+- מקצוענים צעירים
+- חובבי אופנה אקולוגית
+
+## Industry
+Fashion E-commerce
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://-817f0f13.zappy5.app/sitemap.xml
+- Robots: https://-817f0f13.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://-817f0f13.zappy5.app/llms-full.txt
+- Products (JSON): https://-817f0f13.zappy5.app/products.json
+- Products (Google Merchant RSS): https://-817f0f13.zappy5.app/product-feed.xml
